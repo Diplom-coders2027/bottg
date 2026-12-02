@@ -228,3 +228,7 @@ _minted-*
 ~*.xls*
 ~*.ppt*
 *.tmp
+
+# Local bot database
+bot_database.db
+bot_database.db-*
